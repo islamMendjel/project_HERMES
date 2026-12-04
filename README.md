@@ -1,2 +1,2 @@
-# project_PHOBOS
-PHOBOS — Experimental Research Protocol &amp; Living Lab Notebook
+# project_HERMES
+project HERMES — Experimental Research Protocol &amp; Living Lab Notebook
