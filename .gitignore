@@ -1,0 +1,17 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ViZDoom runtime artifacts
+_vizdoom/
+_vizdoom.ini
+
+# Proprietary game data (users provide their own IWAD)
+*.wad
+*.WAD
+
+# Regenerable datasets & large MP4 exports (publish MP4s via GitHub Releases)
+data/datasets/*.npz
+data/videos/*.mp4
